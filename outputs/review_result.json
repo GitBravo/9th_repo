@@ -1,0 +1,53 @@
+{
+  "students": [
+    {
+      "name": "김민준",
+      "attempt": 2,
+      "verdict": "pass",
+      "history": [
+        {
+          "attempt": 1,
+          "verdict": "fail",
+          "feedback": "869바이트로 상한(650)을 219바이트 초과함. 마지막 요약 반복 문장 삭제 및 세 번째 문장 부연 축약 지시"
+        }
+      ],
+      "checks": {
+        "bytes": {"ok": true, "value": 591},
+        "endings": {"ok": true, "detail": ""},
+        "banned": {"ok": true, "detail": ""},
+        "structure": {"ok": true, "detail": "가치(문제의식)→진단(통계·설문)→해결(제안서) 흐름 확인"},
+        "intro_dup": {"ok": true, "detail": "템플릿 A, 중복 없음"},
+        "factuality": {"ok": true, "detail": "전사본 대조 — 모든 활동·수치가 transcribed.json에 근거함"}
+      },
+      "feedback": null
+    },
+    {
+      "name": "이서연",
+      "attempt": 1,
+      "verdict": "pass",
+      "checks": {
+        "bytes": {"ok": true, "value": 649},
+        "endings": {"ok": true, "detail": ""},
+        "banned": {"ok": true, "detail": ""},
+        "structure": {"ok": true, "detail": "가치(호기심·문제의식)→진단(2지점 비교 관찰)→해결(포스터·후속 탐구) 흐름 확인"},
+        "intro_dup": {"ok": true, "detail": "템플릿 B, 중복 없음"},
+        "factuality": {"ok": true, "detail": "전사본 대조 — '약 2배', '3주간' 등 수치 모두 활동지에 근거함"}
+      },
+      "feedback": null
+    },
+    {
+      "name": "박지훈",
+      "attempt": 1,
+      "verdict": "pass",
+      "checks": {
+        "bytes": {"ok": true, "value": 599},
+        "endings": {"ok": true, "detail": ""},
+        "banned": {"ok": true, "detail": ""},
+        "structure": {"ok": true, "detail": "가치(개념 적용처 탐색)→진단(요일별 분석)→해결(아이디어 전달) 흐름 확인"},
+        "intro_dup": {"ok": true, "detail": "템플릿 C, 중복 없음"},
+        "factuality": {"ok": true, "detail": "전사본 대조 — [판독불가]였던 '반영 정도'를 초안에서 단정하지 않았음을 확인"}
+      },
+      "feedback": null
+    }
+  ]
+}
